@@ -1,11 +1,27 @@
-<div align="center">
+# Mosarof Creator BD
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Official personal portfolio, YouTube channel hub, bilingual tech blog, and creator showcase of **Mosarof Hossain**.
 
-  <h1>Built with AI Studio</h2>
+## Key Features
+- **7 Complete Pages**: Home, About Me, Portfolio, Blog, YouTube Videos, Social Media, and Contact.
+- **Bilingual Support**: Instant switching between **English** and **Bengali (বাংলা)**.
+- **Centralized Content Management**: Update the brand name, YouTube channel link, videos, blog posts, portfolio projects, images, and social links in a single file (`src/data/siteContent.ts`).
+- **Cloudflare Pages Ready**: Builds cleanly into `dist/` with `npm run build` and includes `public/_redirects` for SPA routing.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Quick Customization Map
+- **Website Name, Email, YouTube Channel URL, Videos, Blog, Social Links**: `src/data/siteContent.ts`
+- **Images & Photos**: Replace or add files in `src/assets/images/` and update paths in `IMAGES` inside `src/data/siteContent.ts`
+- **Colors & Fonts**: `src/index.css`
+- **SEO Title, Description & Schema.org**: `index.html`
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Cloudflare Pages Deployment
+1. Push this entire project folder to a GitHub repository.
+2. Open **Cloudflare Dashboard -> Workers & Pages -> Create -> Pages -> Connect to Git**.
+3. Use these build settings:
+   - **Framework preset**: `Vite`
+   - **Build command**: `npm run build`
+   - **Build output directory**: `dist`
+   - **Environment variable** (optional): `NODE_VERSION = 20`
+4. Every time you edit `src/data/siteContent.ts` (even from your phone on GitHub), Cloudflare Pages will automatically rebuild and publish your updated site.
 
-</div>
+For full Bengali instructions on mobile editing and backups, see `UPDATE_AND_BACKUP_GUIDE_BN.md`.

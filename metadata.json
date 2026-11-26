@@ -1,0 +1,6 @@
+{
+  "name": "Mosarof Creator Hub",
+  "description": "Personal professional portfolio of Mosarof Hossain covering technology tutorials, mobile banking education, digital content creation, and blogging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
